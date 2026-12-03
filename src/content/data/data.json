@@ -13,9 +13,11 @@
       "link": "https://doi.org/10.1038/s41597-026-07320-1",
       "imageUrl": "./sea-emissions.jpg"
     },
-    {
-      "title": "Firm-level Net-Zero Commitments in Asia",
-      "description": "Coming soon!"
+     {
+      "title": "Chinese Electric Vehicle Policy Database",
+      "description": "A policy database covering 7,300 Chinese electric vehicle policy documents issued by national, provincial, and municipal bodies from the early 2000s to 2023, developed by annotating each record with its policy goals, instrument type, and targeted supply-chain stage through rule-based filters, LLM-assisted coding, and manual checks. The dataset supports analyses of policy design, sequencing, and diffusion across levels of government in a field where comprehensive records of China’s EV policy evolution remain fragmented. Built with Gap Peng, Wangyang Hu, and Sebastian Sewerin and published in [Scientific Data](https://doi.org/10.1038/s41597-026-07708-z).",
+      "link": "https://www.nature.com/articles/s41597-026-07708-z",
+      "imageUrl": "./EV_SD.jpg"
     }
   ]
 }
